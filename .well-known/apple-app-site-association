@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["SW9MGVNP56.com.vision.eze.crackthecode"],
+        "appID": "SW9MGVNP56.com.vision.eze.crackthecode",
+        "components": [{ "/": "/add/*", "comment": "Eze Arcade friend invite links" }],
+        "paths": ["/add/*"]
+      }
+    ]
+  }
+}
